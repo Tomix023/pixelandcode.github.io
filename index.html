@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pixel & Code | Diseño Web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pixel & Code - Creamos páginas web modernas, funcionales y personalizadas.">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #0b0f1a;
+      color: #eaeaf0;
+    }
+
+    nav {
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #eaeaf0;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    header {
+      padding: 120px 20px;
+      text-align: center;
+      background: radial-gradient(circle at top, #7c3aed, #020617);
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 90px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section.alt {
+      background: linear-gradient(135deg, #020617, #0b1025);
+      border-radius: 40px;
+    }
+
+    h2 {
+      font-size: 2.4rem;
+      margin-bottom: 30px;
+      color: #a78bfa;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.04);
+      padding: 35px;
+      border-radius: 25px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #7dd3fc;
+    }
+
+    .price {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #34d399;
+      margin: 15px 0;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      border-radius: 40px 40px 0 0;
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 18px 40px;
+      background: #020617;
+      color: white;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #020617;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#">Inicio</a>
+  <a href="#sobre">Sobre Nosotros</a>
+  <a href="#ofrecemos">Servicios</a>
+  <a href="#precios">Precios</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<header>
+  <h1>Pixel & Code</h1>
+  <p>
+    Diseñamos páginas web modernas y funcionales para empresas y proyectos personales.
+    Nos encargamos del diseño, la estructura y la experiencia digital completa.
+  </p>
+</header>
+
+<section id="sobre">
+  <h2>Quiénes Somos</h2>
+  <p>
+    Pixel & Code nace con la idea de facilitar el marketing digital de empresas y emprendedores,
+    eliminando la complejidad técnica que supone crear una página web desde cero.
+  </p>
+  <p>
+    Nos centramos en escuchar al cliente, entender su visión y transformarla en una web clara,
+    atractiva y alineada con sus objetivos. Creemos que una buena web no solo debe verse bien,
+    sino también comunicar y generar confianza.
+  </p>
+</section>
+
+<section id="ofrecemos" class="alt">
+  <h2>Qué Ofrecemos</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Diseño Web Personalizado</h3>
+      <p>
+        Cada página web se diseña desde cero, adaptándose completamente al estilo y necesidades
+        del cliente. Nada de plantillas genéricas.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Webs Corporativas</h3>
+      <p>
+        Ideales para empresas que buscan una presencia online profesional, clara y bien estructurada.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Landing Pages</h3>
+      <p>
+        Páginas orientadas a captar clientes, perfectas para promociones, servicios concretos o campañas.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Asesoramiento Digital</h3>
+      <p>
+        Te ayudamos a definir la estructura, contenidos y enfoque de tu web para obtener mejores resultados.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="precios">
+  <h2>Precios</h2>
+  <p>
+    Ofrecemos precios accesibles pensados para emprendedores y pequeños negocios.
+    Todos los precios son <strong>negociables</strong>.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Web Básica</h3>
+      <div class="price">50 €</div>
+      <p>
+        Página web sencilla, moderna y responsive. Ideal para empezar a tener presencia online.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Web Profesional</h3>
+      <div class="price">70 €</div>
+      <p>
+        Web más completa, con varias secciones, mejor diseño y estructura personalizada.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Proyecto a Medida</h3>
+      <div class="price">A convenir</div>
+      <p>
+        Para proyectos especiales o ideas concretas. Analizamos tu caso y te damos una propuesta.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Garantía Total</h2>
+  <p>
+    Podemos crear páginas web del tipo que el cliente solicite. Si el resultado final no cumple
+    con lo acordado o no te gusta, <strong>reembolsamos el dinero</strong>.
+  </p>
+  <p>
+    Nuestra prioridad es que quedes satisfecho con el resultado final.
+  </p>
+</section>
+
+<section id="contacto" class="cta">
+  <h2>Contacto</h2>
+  <p>Email: <strong>tomasoidegonmar@gmail.com</strong></p>
+  <p>Teléfono: <strong>622 71 16 26</strong></p>
+  <a href="mailto:tomasoidegonmar@gmail.com">Contactar</a>
+</section>
+
+<footer>
+  © 2025 Pixel & Code · Diseño Web
+</footer>
+
+</body>
+</html>
